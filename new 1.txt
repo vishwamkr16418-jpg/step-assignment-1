@@ -1,0 +1,140 @@
+1.	Write a program to find the age of Harry if the birth year is 2000. Assume the Current Year is 2024
+I/P => NONE
+O/P => Harry's age in 2024 is ___  complete this code with correct output
+
+ANS - public class AgeOfHarry {
+    public static void main(String[] args) {
+        
+        int birthYear = 2000;
+        int currentYear = 2024;
+        int age;
+
+        age = currentYear - birthYear;
+
+        System.out.println("Harry's age in 2024 is " + age);
+    }
+}
+
+
+2. Sam’s mark in Maths is 94, Physics is 95 and Chemistry is 96 out of 100. Find the average percent mark in PCM
+I/P => NONE
+O/P => Sam’s average mark in PCM is ___ 
+
+ANS - public class AveragePCM {
+    public static void main(String[] args) {
+        
+        int maths = 94;
+        int physics = 95;
+        int chemistry = 96;
+        
+        double average;
+
+        average = (maths + physics + chemistry) / 3.0;
+
+        System.out.println("Sam’s average mark in PCM is " + average + "%");
+    }
+}
+
+3.	Create a program to convert the distance of 10.8 kilometers to miles.
+Hint: 1 km = 1.6 miles
+I/P => NONE
+O/P => The distance  ___ km in miles is ___
+ANS -  public class KmToMiles {
+    public static void main(String[] args) {
+        
+        double kilometers = 10.8;
+        double miles;
+        
+        // 1 km = 1.6 miles
+        miles = kilometers * 1.6;
+
+        System.out.println("The distance " + kilometers + " km in miles is " + miles);
+    }
+}1.	 Write a program to create a basic calculator for addition, subtraction, multiplication, and division. The program should ask for two numbers (floating point) and perform all the operations
+Hint => 
+Create a variable number1 and number2 and take user inputs.
+Perform Arithmetic Operations of addition, subtraction, multiplication, and division assign the result to a variable, and finally print the result
+I/P => number1, number2
+O/P => The addition, subtraction, multiplication, and division value of 2 numbers ___ and ___ is ___, ____, ____, and ___
+Write a program to create a basic calculator for addition, subtraction, multiplication, and division. The program should ask for two numbers (floating point) and perform all the operations
+Hint => 
+Create a variable number1 and number2 and take user inputs.
+Perform Arithmetic Operations of addition, subtraction, multiplication, and division assign the result to a variable, and finally print the result
+I/P => number1, number2
+O/P => The addition, subtraction, multiplication, and division value of 2 numbers ___ and ___ is ___, ____, ____, and ___
+ANS - import java.util.Scanner;
+
+public class BasicCalculator {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        double number1, number2;
+        double add, sub, mul, div;
+        System.out.print("Enter first number: ");
+        number1 = sc.nextDouble();
+
+        System.out.print("Enter second number: ");
+        number2 = sc.nextDouble();
+        add = number1 + number2;
+        sub = number1 - number2;
+        mul = number1 * number2;
+        div = number1 / number2;
+        System.out.println("The addition, subtraction, multiplication, and division value of 2 numbers "
+                + number1 + " and " + number2 + " is "
+                + add + ", " + sub + ", " + mul + ", and " + div);
+
+        sc.close();
+    }
+}
+2.	Write a program that takes the base and height in cm to find the area of a triangle in square inches and square centimeters 
+Hint => Area of a Triangle is ½ * base * height and 1 in = 2.54 cm
+I/P => base, height
+O/P => The Area of the triangle in sq in is ___ and sq cm is ___
+ANS - import java.util.Scanner;
+
+public class TriangleArea {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        double base, height;
+        double areaSqCm, areaSqIn;
+        System.out.print("Enter base in cm: ");
+        base = sc.nextDouble();
+        System.out.print("Enter height in cm: ");
+        height = sc.nextDouble();
+        areaSqCm = 0.5 * base * height;
+        double baseInch = base / 2.54;
+        double heightInch = height / 2.54;
+        areaSqIn = 0.5 * baseInch * heightInch;
+        System.out.println("The Area of the triangle in sq in is " 
+                + areaSqIn + " and sq cm is " + areaSqCm);
+
+        sc.close();
+    }
+}
+1.	Write a TemperaturConversion program, given the temperature in Celsius as input outputs the temperature in Fahrenheit
+Hint => 
+a.	Create a celsius variable and take the temperature as user input
+b.	Use the Formulae Celsius to Fahrenheit:   (°C × 9/5) + 32 = °F and assign to farenheitResult  and print the result
+I/P => celcius
+O/P =>  The ____ celsius is _____ Fahrenheit
+ANS - import java.util.Scanner;
+
+public class TemperatureConversion {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        double celsius;
+        double fahrenheitResult;
+        System.out.print("Enter temperature in Celsius: ");
+        celsius = sc.nextDouble();
+        fahrenheitResult = (celsius * 9 / 5) + 32;
+        System.out.println("The " + celsius + " celsius is " 
+                + fahrenheitResult + " fahrenheit");
+
+        sc.close();
+    }
+}
